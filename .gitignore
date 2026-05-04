@@ -1,0 +1,26 @@
+# MNIST .npy created by data/convert.py (X_train.npy is 179 MB, over GitHub limits)
+data/X_*.npy
+data/y_*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# LaTeX build artefacts (when compiling locally)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+EE559_finalreport.pdf
